@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+new/
+try/
+venv/
+env/
+ENV/
+
+# Game artifacts
+game_logs/
+game_log_*.txt
+
+# Archives
+*.zip
+
+# Media files
+*.mov
+*.mp4
+
+# Office files
+*.pptx
+*.ppt
+
+# Old files
+OLD_*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
